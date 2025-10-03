@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "food-in-wild:block/blueberry_age0"
+    },
+    "age=1": {
+      "model": "food-in-wild:block/blueberry_age1"
+    },
+    "age=2": {
+      "model": "food-in-wild:block/blueberry_age2"
+    },
+    "age=3": {
+      "model": "food-in-wild:block/blueberry_age3"
+    },
+    "age=4": {
+      "model": "food-in-wild:block/blueberry_age4"
+    },
+    "age=5": {
+      "model": "food-in-wild:block/blueberry_age5"
+    }
+  }
+}

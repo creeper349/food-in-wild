@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "food-in-wild:block/purified_water_bottle_block" }
+  }
+}

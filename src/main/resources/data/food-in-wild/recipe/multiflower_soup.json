@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "A": {
+      "item": "minecraft:lilac"
+    },
+    "B": {
+      "item": "minecraft:bowl"
+    },
+    "C": {
+      "item": "minecraft:poppy"
+    },
+    "D": {
+      "item": "minecraft:cornflower"
+    },
+    "E": {
+      "item": "minecraft:blue_orchid"
+    },
+    "F": {
+      "item": "minecraft:oxeye_daisy"
+    },
+    "G": {
+      "item": "minecraft:honey_bottle"
+    },
+    "H": {
+      "tag": "minecraft:tulip"
+    }
+  },
+  "pattern": [
+    "EAF",
+    "DCH",
+    "GBG"
+  ],
+  "result": {
+    "id": "food-in-wild:multiflower_soup",
+    "count": 1
+  }
+}

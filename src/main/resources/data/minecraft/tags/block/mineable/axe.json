@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "food-in-wild:maple_log",
+    "food-in-wild:wolfberry_bush",
+    "food-in-wild:maple_log",
+    "food-in-wild:stripped_maple_log",
+    "food-in-wild:maple_button",
+    "food-in-wild:maple_door",
+    "food-in-wild:maple_fence",
+    "food-in-wild:maple_fence_gate",
+    "food-in-wild:maple_planks",
+    "food-in-wild:maple_pressure_plate",
+    "food-in-wild:maple_slab",
+    "food-in-wild:maple_stairs"
+  ]
+}

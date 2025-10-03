@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:peony"
+        },
+    "result": {
+        "item": "minecraft:pink_dye",
+        "count": 2
+    }
+}

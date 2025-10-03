@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:block",
+  "functions": [
+    {
+      "function": "minecraft:explosion_decay"
+    }
+  ],
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "food-in-wild:presser_base"
+            }
+          ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "food-in-wild:presser_base",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "stage": "1"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "food-in-wild:rapeseed"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "food-in-wild:blocks/presser_base"
+}

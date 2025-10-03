@@ -1,0 +1,17 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:rice"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:cooked_rice",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:bowl"
+    },
+    "water": 5,
+    "time": 200,
+    "experience": 1.0
+}

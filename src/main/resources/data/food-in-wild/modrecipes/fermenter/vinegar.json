@@ -1,0 +1,16 @@
+{
+    "ingredients": [
+        {
+            "item": "minecraft:wheat"
+        },
+        {
+            "item": "food-in-wild:purified_water_bottle"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:vinegar_bottle",
+        "count": 1
+    },
+    "time": 1500,
+    "experience": 1.0
+}

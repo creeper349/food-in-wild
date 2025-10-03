@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "0": {
+      "item": "minecraft:porkchop"
+    },
+    "1": {
+      "item": "minecraft:stick"
+    },
+    "2": {
+      "item": "food-in-wild:onion"
+    }
+  },
+  "pattern": [
+    "  0",
+    " 02",
+    "1  "
+  ],
+  "result": {
+    "id": "food-in-wild:grilled_onion_porkchop",
+    "count": 1
+  }
+}

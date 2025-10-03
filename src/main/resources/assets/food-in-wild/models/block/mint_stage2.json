@@ -1,0 +1,15 @@
+{
+    "parent": "block/block",
+    "textures": {
+        "t": "food-in-wild:block/mint_stage2",
+        "particle": "food-in-wild:block/mint_stage3"
+    },
+    "elements": [
+        {   "from": [  0, 0.5,  0 ],
+            "to":   [ 16, 0.5, 16 ],
+            "faces": {
+                "up":  {"texture": "#t"}
+            }
+        }
+    ]
+}

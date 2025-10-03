@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "up": "food-in-wild:block/herbal_tank_top",
+    "down": "food-in-wild:block/herbal_tank_bottom",
+    "north": "food-in-wild:block/herbal_tank_side",
+    "south": "food-in-wild:block/herbal_tank_side",
+    "east": "food-in-wild:block/herbal_tank_side",
+    "west": "food-in-wild:block/herbal_tank_side",
+    "particle": "food-in-wild:block/herbal_tank_side"
+  }
+}

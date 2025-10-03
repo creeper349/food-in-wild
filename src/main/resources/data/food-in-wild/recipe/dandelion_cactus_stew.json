@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "#": {
+      "item": "minecraft:cactus"
+    },
+    "0": {
+      "item": "minecraft:bowl"
+    },
+    "D":{
+      "item": "minecraft:dandelion"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#D#",
+    " 0 "
+  ],
+  "result": {
+    "id": "food-in-wild:dandelion_cactus_stew",
+    "count": 1
+  }
+}

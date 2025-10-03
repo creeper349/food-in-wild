@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "food-in-wild:aloes_leaves"
+    },
+    {
+      "item": "food-in-wild:aloes_leaves"
+    },
+    {
+      "item": "food-in-wild:purified_water_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:aloes_juice"
+  }
+}

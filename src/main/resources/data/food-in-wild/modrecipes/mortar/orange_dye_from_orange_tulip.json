@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:orange_tulip"
+        },
+    "result": {
+        "item": "minecraft:orange_dye",
+        "count": 1
+    }
+}

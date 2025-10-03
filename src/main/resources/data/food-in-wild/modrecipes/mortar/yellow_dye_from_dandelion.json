@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:dandelion"
+        },
+    "result": {
+        "item": "minecraft:yellow_dye",
+        "count": 1
+    }
+}

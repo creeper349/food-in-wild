@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "tag": "minecraft:stone_crafting_materials"
+    },
+    "V": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "   ",
+    "OVO",
+    "OOO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:herbal_tank"
+  }
+}

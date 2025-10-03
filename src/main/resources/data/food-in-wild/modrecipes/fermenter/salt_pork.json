@@ -1,0 +1,16 @@
+{
+    "ingredients": [
+        {
+            "item": "minecraft:porkchop"
+        },
+        {
+            "item": "food-in-wild:salt"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:salt_pork",
+        "count": 1
+    },
+    "time": 2000,
+    "experience": 2.0
+}

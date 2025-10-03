@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "food-in-wild:block/ginger_stage0"
+  }
+}

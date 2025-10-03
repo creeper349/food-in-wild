@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "food-in-wild:blueberry"
+        },
+    "result": {
+        "item": "food-in-wild:blueberry_jam",
+        "count": 1
+    }
+}

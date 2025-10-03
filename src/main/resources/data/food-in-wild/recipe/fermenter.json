@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "O": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "V": {
+      "tag": "minecraft:terracotta"
+    }
+  },
+  "pattern": [
+    " I ",
+    "VOV",
+    "VVV"
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:fermenter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "food-in-wild:block/packed_sugar_cane_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "food-in-wild:block/packed_sugar_cane"
+    },
+    "axis=z": {
+      "model": "food-in-wild:block/packed_sugar_cane_horizontal",
+      "x": 90
+    }
+  }
+}

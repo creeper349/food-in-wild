@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "food-in-wild:chili_pepper"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:chili_pepper_seed"
+  }
+}

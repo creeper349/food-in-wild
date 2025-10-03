@@ -1,0 +1,23 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:wolfberry"
+        },
+        {
+            "item": "food-in-wild:wolfberry"
+        },
+        {
+            "item": "minecraft:sugar"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:wolfberry_tea",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:glass_bottle"
+    },
+    "water": 10,
+    "time": 200,
+    "experience": 1.0
+}

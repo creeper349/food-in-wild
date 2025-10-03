@@ -1,0 +1,68 @@
+{
+    "ambientocclusion": false,
+    "textures": {
+        "particle": "food-in-wild:block/presser_base_side",
+        "side":"food-in-wild:block/presser_base_side",
+        "down": "food-in-wild:block/herbal_tank_bottom",
+        "oil":"food-in-wild:block/oil"
+    },
+    "elements": [
+        {   "from": [  0, 0,  0 ],
+            "to":   [ 16, 14, 16 ],
+            "faces": {
+              "down":  {"texture": "#down"},
+              "up":  {"texture": "#down"},
+              "north":  {"texture": "#side"},
+              "south":  {"texture": "#side"},
+              "east":  {"texture": "#side"},
+              "west":  {"texture": "#side"}
+            }
+        },
+        {   "from": [  0, 14,  0 ],
+            "to":   [ 16, 16, 2 ],
+            "faces": {
+              "up":  {"texture": "#down"},
+              "north":  {"texture": "#down"},
+              "south":  {"texture": "#down"},
+              "east":  {"texture": "#down"},
+              "west":  {"texture": "#down"}
+            }
+        },
+        {   "from": [  0, 14,  14 ],
+            "to":   [ 16, 16, 16 ],
+            "faces": {
+              "up":  {"texture": "#down"},
+              "north":  {"texture": "#down"},
+              "south":  {"texture": "#down"},
+              "east":  {"texture": "#down"},
+              "west":  {"texture": "#down"}
+            }
+        },
+        {   "from": [  0, 14,  2 ],
+            "to":   [ 2, 16, 14 ],
+            "faces": {
+              "up":  {"texture": "#down"},
+              "north":  {"texture": "#down"},
+              "south":  {"texture": "#down"},
+              "east":  {"texture": "#down"},
+              "west":  {"texture": "#down"}
+            }
+        },
+        {   "from": [  14, 14,  2 ],
+            "to":   [ 16, 16, 14 ],
+            "faces": {
+              "up":  {"texture": "#down"},
+              "north":  {"texture": "#down"},
+              "south":  {"texture": "#down"},
+              "east":  {"texture": "#down"},
+              "west":  {"texture": "#down"}
+            }
+        },
+        {   "from": [  2, 14,  2 ],
+            "to":   [ 14, 15, 14 ],
+            "faces": {
+              "up":  {"texture": "#oil"}
+            }
+        }
+    ]
+}

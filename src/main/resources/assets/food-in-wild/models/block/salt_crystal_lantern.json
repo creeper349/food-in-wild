@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "up": "food-in-wild:block/salt_crystal_lantern",
+    "down": "food-in-wild:block/salt_crystal_lantern",
+    "north": "food-in-wild:block/salt_crystal_lantern",
+    "south": "food-in-wild:block/salt_crystal_lantern",
+    "east": "food-in-wild:block/salt_crystal_lantern",
+    "west": "food-in-wild:block/salt_crystal_lantern",
+    "particle": "food-in-wild:block/salt_crystal_lantern"
+  }
+}

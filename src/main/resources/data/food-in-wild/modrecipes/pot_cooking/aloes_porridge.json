@@ -1,0 +1,26 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:rice"
+        },
+        {
+            "item": "food-in-wild:aloes_leaves"
+        },
+        {
+            "item": "minecraft:sugar"
+        },
+        {
+            "item": "minecraft:poppy"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:aloes_porridge",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:bowl"
+    },
+    "water": 10,
+    "time": 200,
+    "experience": 1.0
+}

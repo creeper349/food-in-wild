@@ -1,0 +1,25 @@
+{
+	"required": true,
+	"package": "com.food_in_wild.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BlockUndeadTargetMixin",
+		"LilyPadMixin",
+		"GlassBottleMixin",
+		"PotionBottleMixin",
+		"HoneyBottleMixin",
+        "PlayerNewAttrMixin",
+        "EntityInPowderSnowMixin",
+        "VillagerMintCandyMixin",
+        "GoalAccessor",
+        "GenericPortableItemMixin",
+        "BowlBlockPlaceMixin",
+        "FoxEatGoalMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

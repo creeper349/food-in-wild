@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "food-in-wild:salt_pan"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "food-in-wild:blocks/salt_pan"
+}

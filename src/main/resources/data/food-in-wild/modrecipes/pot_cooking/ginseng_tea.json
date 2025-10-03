@@ -1,0 +1,20 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:ginseng"
+        },
+        {
+            "item": "food-in-wild:ginseng"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:ginseng_tea",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:glass_bottle"
+    },
+    "water": 10,
+    "time": 200,
+    "experience": 1.0
+}

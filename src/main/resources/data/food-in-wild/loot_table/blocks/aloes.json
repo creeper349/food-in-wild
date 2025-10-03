@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "food-in-wild:aloes",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "stage": "0"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "food-in-wild:aloes_leaves"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "food-in-wild:aloes",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "stage": "1"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "food-in-wild:aloes_leaves"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "block": "food-in-wild:aloes",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "stage": "2"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "conditions": [
+                {
+                  "condition": "minecraft:match_tool",
+                  "predicate": {
+                    "items": "minecraft:shears"
+                  }
+                }
+              ],
+              "name": "food-in-wild:aloes"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+              {
+              "function": "minecraft:set_count",
+              "count": 4
+              }
+            ],
+              "name": "food-in-wild:aloes_leaves"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "food-in-wild:blocks/ginseng_plant"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "food-in-wild:block/wolfberry_cross",
+  "textures": {
+    "cross": "food-in-wild:block/wolfberry_stage2"
+  }
+}

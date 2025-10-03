@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "food-in-wild:block/stove_front",
+    "side": "food-in-wild:block/stove_side",
+    "top": "food-in-wild:block/stove_top",
+    "bottom":"food-in-wild:block/stove_bottom"
+  }
+}

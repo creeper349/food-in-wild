@@ -1,0 +1,11 @@
+{
+	"required": false,
+	"package": "com.food-in-wild.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

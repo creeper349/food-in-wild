@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:torchflower"
+        },
+    "result": {
+        "item": "minecraft:orange_dye",
+        "count": 1
+    }
+}

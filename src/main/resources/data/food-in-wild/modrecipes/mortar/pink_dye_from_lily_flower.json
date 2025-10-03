@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "food-in-wild:lily_flower"
+        },
+    "result": {
+        "item": "minecraft:pink_dye",
+        "count": 2
+    }
+}

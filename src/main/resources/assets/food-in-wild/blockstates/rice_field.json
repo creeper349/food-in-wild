@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "moisture=false": { "model": "food-in-wild:block/rice_field" },
+    "moisture=true": { "model": "food-in-wild:block/rice_field_moisture" }
+  }
+}

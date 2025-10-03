@@ -1,0 +1,23 @@
+{
+    "ingredients": [
+        {
+            "item": "minecraft:sugar"
+        },
+        {
+            "item": "food-in-wild:ginger"
+        },
+        {
+            "item": "food-in-wild:ginger"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:ginger_tea",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:glass_bottle"
+    },
+    "water": 10,
+    "time": 200,
+    "experience": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "tag": "minecraft:copper_ingot"
+    },
+    "V": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "O O",
+    "OVO",
+    "OOO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:pot"
+  }
+}

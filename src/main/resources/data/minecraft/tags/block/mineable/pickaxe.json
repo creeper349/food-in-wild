@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "food-in-wild:herbal_tank",
+    "food-in-wild:salt_pan",
+    "food-in-wild:presser_base",
+    "food-in-wild:fermenter",
+    "food-in-wild:mortar",
+    "food-in-wild:stove"
+  ]
+}

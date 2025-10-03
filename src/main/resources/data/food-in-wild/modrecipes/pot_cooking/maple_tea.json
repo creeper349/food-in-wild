@@ -1,0 +1,23 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:maple_leaves"
+        },
+        {
+            "item": "food-in-wild:maple_leaves"
+        },
+        {
+            "item": "minecraft:sugar"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:maple_tea",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:glass_bottle"
+    },
+    "water": 5,
+    "time": 200,
+    "experience": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "0": {
+      "item": "food-in-wild:garlic"
+    },
+    "1": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "  0",
+    " 0 ",
+    "1  "
+  ],
+  "result": {
+    "id": "food-in-wild:grilled_garlic",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "food-in-wild:block/ginseng_stage1"
+  }
+}

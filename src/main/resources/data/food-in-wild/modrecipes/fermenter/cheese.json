@@ -1,0 +1,20 @@
+{
+    "ingredients": [
+        {
+            "item": "minecraft:milk_bucket"
+        },
+        {
+            "item": "food-in-wild:salt"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:cheese",
+        "count": 1
+    },
+    "remainder": {
+            "item": "minecraft:bucket",
+            "count": 1
+        },
+    "time": 1000,
+    "experience": 1.0
+}

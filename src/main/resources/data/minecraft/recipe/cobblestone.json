@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "replace": false,
+  "category": "misc",
+  "key": {
+    "O": {
+      "item": "food-in-wild:stone_fragment"
+    }
+  },
+  "pattern": [
+    "OO ",
+    "OO ",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:cobblestone"
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:sweet_berries"
+        },
+    "result": {
+        "item": "food-in-wild:sweet_berries_jam",
+        "count": 1
+    }
+}

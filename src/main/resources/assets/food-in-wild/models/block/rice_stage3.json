@@ -1,0 +1,6 @@
+{
+  "parent": "food-in-wild:block/rice_cross",
+  "textures": {
+    "cross": "food-in-wild:block/rice_stage3"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "food-in-wild:block/maple_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "food-in-wild:block/maple_log"
+    },
+    "axis=z": {
+      "model": "food-in-wild:block/maple_log_horizontal",
+      "x": 90
+    }
+  }
+}

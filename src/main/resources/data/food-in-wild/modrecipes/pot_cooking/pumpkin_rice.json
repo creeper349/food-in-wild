@@ -1,0 +1,23 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:rice"
+        },
+        {
+            "item": "minecraft:pumpkin"
+        },
+        {
+            "item": "minecraft:sugar"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:pumpkin_rice",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:bowl"
+    },
+    "water": 5,
+    "time": 200,
+    "experience": 1.0
+}

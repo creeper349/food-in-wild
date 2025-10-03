@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "food-in-wild:garlic"
+        },
+    "result": {
+        "item": "food-in-wild:minced_garlic",
+        "count": 2
+    }
+}

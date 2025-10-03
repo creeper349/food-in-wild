@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:poppy"
+        },
+    "result": {
+        "item": "minecraft:red_dye",
+        "count": 1
+    }
+}

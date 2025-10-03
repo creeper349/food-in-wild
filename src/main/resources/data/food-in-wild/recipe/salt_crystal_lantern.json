@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "food-in-wild:salt"
+    },
+    "O": {
+      "item": "minecraft:torch"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#O#",
+    " # "
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:salt_crystal_lantern"
+  }
+}

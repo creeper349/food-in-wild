@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "food-in-wild:block/stripped_maple_log_top",
+    "side": "food-in-wild:block/stripped_maple_log"
+  }
+}

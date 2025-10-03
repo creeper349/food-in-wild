@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:cornflower"
+        },
+    "result": {
+        "item": "minecraft:blue_dye",
+        "count": 1
+    }
+}

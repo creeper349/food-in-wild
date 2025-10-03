@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    },
+    {
+      "item": "food-in-wild:rice_field"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "minecraft:dirt"
+  }
+}

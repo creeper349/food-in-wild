@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "count=1": {
+      "model": "food-in-wild:block/mint_candy_1"
+    },
+    "count=2": {
+      "model": "food-in-wild:block/mint_candy_2"
+    },
+    "count=3": {
+      "model": "food-in-wild:block/mint_candy_3"
+    },
+    "count=4": {
+      "model": "food-in-wild:block/mint_candy_4"
+    }
+  }
+}

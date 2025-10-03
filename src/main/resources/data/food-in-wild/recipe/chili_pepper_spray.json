@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "food-in-wild:chili_pepper_powder"
+    },
+    {
+      "item": "food-in-wild:chili_pepper_powder"
+    },
+    {
+      "item": "food-in-wild:chili_pepper_powder"
+    },
+    {
+      "item": "food-in-wild:purified_water_bottle"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:chili_pepper_spray"
+  }
+}

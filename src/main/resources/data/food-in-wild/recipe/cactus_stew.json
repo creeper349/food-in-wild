@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "#": {
+      "item": "minecraft:cactus"
+    },
+    "0": {
+      "item": "minecraft:bowl"
+    }
+  },
+  "pattern": [
+    " # ",
+    "# #",
+    " 0 "
+  ],
+  "result": {
+    "id": "food-in-wild:cactus_stew",
+    "count": 1
+  }
+}

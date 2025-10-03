@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "food-in-wild:chili_pepper"
+        },
+    "result": {
+        "item": "food-in-wild:chili_pepper_powder",
+        "count": 2
+    }
+}

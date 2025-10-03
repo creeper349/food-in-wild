@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:pink_tulip"
+        },
+    "result": {
+        "item": "minecraft:pink_dye",
+        "count": 1
+    }
+}

@@ -1,0 +1,94 @@
+{
+  "variants": {
+    "facing=east,fill=0,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty",
+      "y": 90
+    },
+    "facing=east,fill=1,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_1",
+      "y": 90
+    },
+    "facing=east,fill=2,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_2",
+      "y": 90
+    },
+    "facing=north,fill=0,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty"
+    },
+    "facing=north,fill=1,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_1"
+    },
+    "facing=north,fill=2,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_2"
+    },
+    "facing=south,fill=0,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty",
+      "y": 180
+    },
+    "facing=south,fill=1,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_1",
+      "y": 180
+    },
+    "facing=south,fill=2,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_2",
+      "y": 180
+    },
+    "facing=west,fill=0,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty",
+      "y": 270
+    },
+    "facing=west,fill=1,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_1",
+      "y": 270
+    },
+    "facing=west,fill=2,fluid=purified_water": {
+      "model": "food-in-wild:block/glass_bottle_hanging_purified_water_2",
+      "y": 270
+    },
+    "facing=east,fill=0,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty",
+      "y": 90
+    },
+    "facing=east,fill=1,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_1",
+      "y": 90
+    },
+    "facing=east,fill=2,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_2",
+      "y": 90
+    },
+    "facing=north,fill=0,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty"
+    },
+    "facing=north,fill=1,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_1"
+    },
+    "facing=north,fill=2,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_2"
+    },
+    "facing=south,fill=0,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty",
+      "y": 180
+    },
+    "facing=south,fill=1,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_1",
+      "y": 180
+    },
+    "facing=south,fill=2,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_2",
+      "y": 180
+    },
+    "facing=west,fill=0,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_empty",
+      "y": 270
+    },
+    "facing=west,fill=1,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_1",
+      "y": 270
+    },
+    "facing=west,fill=2,fluid=maple_syrup": {
+      "model": "food-in-wild:block/glass_bottle_hanging_maple_syrup_2",
+      "y": 270
+    }
+  }
+}

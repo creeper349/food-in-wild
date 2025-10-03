@@ -1,0 +1,9 @@
+{
+    "ingredient": {
+            "item": "minecraft:allium"
+        },
+    "result": {
+        "item": "minecraft:magenta_dye",
+        "count": 1
+    }
+}

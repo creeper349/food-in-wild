@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "food-in-wild:block/pot",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "food-in-wild:block/pot"
+    },
+    "facing=south": {
+      "model": "food-in-wild:block/pot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "food-in-wild:block/pot",
+      "y": 270
+    }
+  }
+}

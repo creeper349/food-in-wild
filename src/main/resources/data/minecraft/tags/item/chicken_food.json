@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "food-in-wild:chili_pepper_seed",
+    "food-in-wild:rapeseed",
+    "food-in-wild:cabbage_seed",
+    "food-in-wild:rice"
+  ]
+}

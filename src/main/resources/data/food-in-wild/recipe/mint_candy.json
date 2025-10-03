@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "food-in-wild:mint"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:mint_candy"
+  }
+}

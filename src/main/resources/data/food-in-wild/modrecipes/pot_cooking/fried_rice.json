@@ -1,0 +1,29 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:rice"
+        },
+        {
+            "item": "food-in-wild:cabbage_leave"
+        },
+        {
+            "item": "food-in-wild:minced_garlic"
+        },
+        {
+            "item": "food-in-wild:onion"
+        },
+        {
+            "item": "minecraft:carrot"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:fried_rice",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:bowl"
+    },
+    "water": 5,
+    "time": 200,
+    "experience": 1.0
+}

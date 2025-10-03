@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "minecraft:stone_crafting_materials"
+    },
+    "O": {
+      "tag": "minecraft:stone_material_slabs"
+    }
+  },
+  "pattern": [
+    "O O",
+    "OOO",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "food-in-wild:presser_base"
+  }
+}

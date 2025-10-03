@@ -1,0 +1,25 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:cabbage_leave"
+        },
+        {
+            "item": "food-in-wild:cabbage_leave"
+        },
+        {
+            "item": "food-in-wild:chili_pepper_powder"
+        },
+        {
+            "item": "food-in-wild:chili_pepper_powder"
+        },
+        {
+            "item": "food-in-wild:minced_garlic"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:spicy_cabbage",
+        "count": 2
+    },
+    "time": 1500,
+    "experience": 1.0
+}

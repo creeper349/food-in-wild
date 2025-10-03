@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "food-in-wild:block/rapeseed_plant_stage3"
+  }
+}

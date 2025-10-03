@@ -1,0 +1,26 @@
+{
+    "ingredients": [
+        {
+            "item": "minecraft:cod"
+        },
+        {
+            "item": "minecraft:carrot"
+        },
+        {
+            "item": "food-in-wild:cabbage_leave"
+        },
+        {
+            "item": "food-in-wild:salt"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:fish_soup",
+        "count": 1
+    },
+    "container": {
+        "item": "minecraft:bowl"
+    },
+    "water": 10,
+    "time": 200,
+    "experience": 1.0
+}

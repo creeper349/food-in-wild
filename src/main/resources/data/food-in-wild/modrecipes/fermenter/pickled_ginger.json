@@ -1,0 +1,23 @@
+{
+    "ingredients": [
+        {
+            "item": "food-in-wild:ginger"
+        },
+        {
+            "item": "food-in-wild:vinegar_bottle"
+        },
+        {
+            "item": "minecraft:sugar"
+        }
+    ],
+    "result": {
+        "item": "food-in-wild:pickled_ginger",
+        "count": 1
+    },
+    "remainder": {
+            "item": "minecraft:glass_bottle",
+            "count": 1
+        },
+    "time": 1500,
+    "experience": 1.0
+}

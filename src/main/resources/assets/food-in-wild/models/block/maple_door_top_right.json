@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "food-in-wild:block/maple_door_bottom",
+    "top": "food-in-wild:block/maple_door_top"
+  }
+}
