@@ -16,8 +16,8 @@ import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.state.StateManager;
 import net.minecraft.state.property.IntProperty;
-import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
+import net.minecraft.util.ItemActionResult;
 import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.random.Random;
@@ -65,7 +65,7 @@ public class SaltPanBlock extends Block {
         if (stage > 0 && stage < 3) {
             Biome biome = world.getBiome(pos).value();
             float temperature = biome.getTemperature();
-            if (random.nextInt((int)(50 - 10 * temperature)) == 0) {
+            if (random.nextInt((int)(25 - 10 * temperature)) == 0) {
                 world.setBlockState(pos, state.with(STAGE, stage + 1));
                 world.playSound(null, pos, SoundEvents.BLOCK_FIRE_EXTINGUISH, SoundCategory.BLOCKS);
                 world.spawnParticles(ParticleTypes.SMOKE, 
@@ -76,28 +76,28 @@ public class SaltPanBlock extends Block {
     }
 
     @Override
-    public ActionResult onUse(BlockState state, World world, BlockPos pos, PlayerEntity player, BlockHitResult hit) {
+    protected ItemActionResult onUseWithItem(ItemStack stack, BlockState state, World world, BlockPos pos, PlayerEntity player, Hand hand, BlockHitResult hit) {
         int stage = state.get(STAGE);
-        if (!world.isClient()) {
-            if (player.getMainHandStack().isOf(Items.WATER_BUCKET) && stage == 0) {
-                world.setBlockState(pos, state.with(STAGE, 1));
-                if (!player.isCreative()) {
-                    player.setStackInHand(Hand.MAIN_HAND, Items.BUCKET.getDefaultStack());
-                }
-                world.playSound(null, pos, SoundEvents.ITEM_BUCKET_EMPTY, SoundCategory.BLOCKS);
-            } else {
-                if (stage == 3) {
-                    world.setBlockState(pos, state.with(STAGE, 0));
-                    ItemStack drop = new ItemStack(Ingredients.SALT);
-                    ItemEntity entity = new ItemEntity(world, 
-                        pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5,
-                        drop);
-                    world.spawnEntity(entity);
-                    world.playSound(null, pos, SoundEvents.ENTITY_ITEM_FRAME_REMOVE_ITEM, SoundCategory.BLOCKS);
-                }
+        if (player.getStackInHand(hand).isOf(Items.WATER_BUCKET) && stage == 0) {
+            world.setBlockState(pos, state.with(STAGE, 1));
+            if (!player.isCreative()) {
+                player.setStackInHand(hand, Items.BUCKET.getDefaultStack());
+            }
+            world.playSound(null, pos, SoundEvents.ITEM_BUCKET_EMPTY, SoundCategory.BLOCKS);
+            return ItemActionResult.SUCCESS;
+        } else {
+            if (stage == 3) {
+                world.setBlockState(pos, state.with(STAGE, 0));
+                ItemStack drop = new ItemStack(Ingredients.SALT);
+                ItemEntity entity = new ItemEntity(world, 
+                    pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5,
+                    drop);
+                world.spawnEntity(entity);
+                world.playSound(null, pos, SoundEvents.ENTITY_ITEM_FRAME_REMOVE_ITEM, SoundCategory.BLOCKS);
+                return ItemActionResult.SUCCESS;
             }
         }
-        return ActionResult.PASS;
+        return ItemActionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
     }
 
     static {

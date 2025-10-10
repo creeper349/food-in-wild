@@ -114,7 +114,7 @@ public class PotBlock extends BlockWithEntity implements Waterloggable {
                 }
                 be.markDirty();
                 world.updateListeners(pos, state, state, 3);
-                if (world.isClient) {world.playSound(null, pos, SoundEvents.ITEM_BUCKET_EMPTY, SoundCategory.BLOCKS);}
+                if (!world.isClient) {world.playSound(null, pos, SoundEvents.ITEM_BUCKET_EMPTY, SoundCategory.BLOCKS);}
                 return ItemActionResult.SUCCESS;
             }
         }
