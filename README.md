@@ -1,4 +1,4 @@
-![figure](src\main\resources\assets\food-in-wild\icon.png)
+![figure](src/main/resources/assets/food-in-wild/icon.png)
 # Food In Wild
 
 This is a Minecraft mod adding many edible plants and special cooking methods. You can enjoy more meals and snacks with special tastes and effects.
