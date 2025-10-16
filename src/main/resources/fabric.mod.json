@@ -3,15 +3,15 @@
 	"id": "food-in-wild",
 	"version": "${version}",
 	"name": "Food In Wild",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This is a Minecraft mod adding many edible plants and special cooking methods. You can enjoy more meals and snacks with special tastes and effects.",
 	"authors": [
-		"Me!"
+		"creeper349"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "GPL-3.0",
 	"icon": "assets/food-in-wild/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -31,7 +31,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.16.14",
-		"minecraft": "~1.21",
+		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*"
 	},
